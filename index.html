@@ -501,6 +501,20 @@
       align-items: center;
     }
     .pricing-features li svg { flex-shrink: 0; color: var(--green-dark); }
+    .coming-soon-note {
+      background: var(--orange-light);
+      border: 1px solid var(--orange-mid);
+      border-radius: 10px;
+      padding: 16px 18px;
+      font-size: 0.85rem;
+      line-height: 1.9;
+      color: #5a3e2a;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      text-align: left;
+    }
+    .coming-soon-note svg { flex-shrink: 0; margin-top: 3px; color: var(--orange-dark); }
 
     /* ===== FAQ ===== */
     #faq { background: var(--orange-light); }
@@ -652,14 +666,14 @@
         <span class="hero-label">Partnership School / 講座</span>
         <div class="hero-price-box">
           <div class="hero-price-item">
-            <div class="label">動画講座のみ</div>
-            <div class="price">¥100,000<span>（税込）</span></div>
-            <div class="desc">ご自身のペースで学べる</div>
+            <div class="label">オンライン動画講座</div>
+            <div class="price">¥98,000<span>（税込）</span></div>
+            <div class="desc">ご自身のペースで学べる・無制限視聴</div>
           </div>
           <div class="hero-price-item">
-            <div class="label">伴走・カウンセリング付きプラン</div>
-            <div class="price">¥200,000<span>（税込）</span></div>
-            <div class="desc">週1回 × 3ヶ月 ＋ 個別サポート</div>
+            <div class="label">3ヶ月伴走コース（定期募集）</div>
+            <div class="price" style="font-size:1.2rem; padding-top:6px;">講座購入者に<br>先行告知</div>
+            <div class="desc">半年に1回・次回募集をお楽しみに</div>
           </div>
         </div>
         <a href="#pricing" class="btn-cta">
@@ -972,8 +986,8 @@
 
         <!-- Plan A -->
         <div class="pricing-card">
-          <div class="pricing-name">動画講座プラン</div>
-          <div class="pricing-price">¥100,000<span> 税込</span></div>
+          <div class="pricing-name">オンライン動画講座</div>
+          <div class="pricing-price">¥98,000<span> 税込</span></div>
           <div class="pricing-note">一括払い ／ 分割相談可</div>
           <ul class="pricing-features">
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>全カリキュラム動画（4テーマ）</li>
@@ -986,26 +1000,27 @@
           </a>
         </div>
 
-        <!-- Plan B (featured) -->
+        <!-- Plan B (coming soon) -->
         <div class="pricing-card featured">
           <div class="pricing-badge">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            おすすめ ── 最大の成果
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            次回募集をお楽しみに
           </div>
-          <div class="pricing-name">伴走・カウンセリング付きプラン</div>
+          <div class="pricing-name">3ヶ月伴走コース</div>
           <div class="pricing-price">¥200,000<span> 税込</span></div>
-          <div class="pricing-note">3ヶ月 ／ 分割相談可</div>
+          <div class="pricing-note">半年に1回・期間限定募集</div>
           <ul class="pricing-features">
-            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>動画プランのすべてを含む</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>動画講座のすべてを含む</li>
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>週1回 × 計12回のオンライン授業</li>
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>個別カウンセリング（月1回）</li>
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>チャットサポート（平日）</li>
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>3ヶ月間の伴走サポート</li>
           </ul>
-          <a href="#form" class="btn-cta">
-            このプランで申込む
-            <small>↓ 定員になり次第締切</small>
-          </a>
+          <div class="coming-soon-note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            半年に1回、期間限定で募集します。<br>
+            動画講座ご購入の方に先行告知しますので、お楽しみに。
+          </div>
         </div>
 
       </div>

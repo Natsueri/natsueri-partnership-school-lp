@@ -540,6 +540,44 @@
       line-height: 1.9;
     }
 
+    /* ===== Story ===== */
+    .story-section {
+      background: #fff;
+      padding: 72px 0;
+    }
+    .story-section--dark {
+      background: transparent;
+      padding: 0 0 2.5rem;
+    }
+    .story-text {
+      font-size: clamp(1rem, 2.8vw, 1.1rem);
+      line-height: 2.2;
+      color: #3d3530;
+      white-space: pre-wrap;
+    }
+    .story-text--light {
+      color: #3a4e3f;
+      text-align: center;
+    }
+    /* 未記入プレースホルダー */
+    .story-placeholder {
+      border: 2px dashed var(--orange-mid);
+      border-radius: 12px;
+      padding: 40px 32px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      line-height: 2;
+    }
+    .story-placeholder--green {
+      border-color: var(--green-mid);
+    }
+    .story-placeholder svg {
+      display: block;
+      margin: 0 auto 12px;
+      opacity: 0.5;
+    }
+
     /* ===== Final CTA ===== */
     #final-cta {
       background: var(--green-mid);
@@ -632,6 +670,31 @@
       </div>
     </div>
   </section>
+
+  <!-- ===== STORY 1（ヘッダー直後）===== -->
+  <section class="story-section">
+    <div class="container">
+      <!--
+        ▼ ここにストーリーを書いてください（目安：1000文字）
+        書き終わったら下の .story-placeholder ブロックを削除して
+        .story-text の段落に差し替えてください。
+
+        例：
+        <p class="story-text">
+          ここに本文を入れます。<br>
+          改行は &lt;br&gt; で。<br>
+          段落を分けるときは &lt;/p&gt;&lt;p class="story-text" style="margin-top:1.6em"&gt; を使ってください。
+        </p>
+      -->
+      <div class="story-placeholder">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        ヘッダー直後のストーリー<br>
+        ここに夏目江理さんのエモいストーリーを書いてください（目安 1,000字）<br>
+        書き終わったらこの div を削除して &lt;p class="story-text"&gt; に差し替えます
+      </div>
+    </div>
+  </section>
+  <!-- ===== /STORY 1 ===== -->
 
   <!-- ===== PAIN ===== -->
   <section id="pain">
@@ -1008,6 +1071,25 @@
         夏目江理が、あなたとパートナーの「一生幸せな結婚生活」を<br>
         全力でサポートします。
       </p>
+      <!-- ===== STORY 2（ボタン直前）===== -->
+      <!--
+        ▼ ここにストーリーを書いてください（目安：1000文字）
+        書き終わったら下の .story-placeholder ブロックを削除して
+        .story-text--light の段落に差し替えてください。
+
+        例：
+        <p class="story-text story-text--light">
+          ここに本文を入れます。
+        </p>
+      -->
+      <div class="story-placeholder story-placeholder--green" style="margin-bottom:2.5rem;">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        ボタン直前のストーリー<br>
+        ここに背中を押すエモいストーリーを書いてください（目安 1,000字）<br>
+        書き終わったらこの div を削除して &lt;p class="story-text story-text--light"&gt; に差し替えます
+      </div>
+      <!-- ===== /STORY 2 ===== -->
+
       <a href="#form" class="btn-cta">
         パートナーシップの学校に参加する
         <small>↓ お申込みはこちらから（残席わずか）</small>

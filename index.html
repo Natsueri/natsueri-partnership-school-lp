@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>パートナーシップの学校【講座】| 夏目江理</title>
+  <meta name="description" content="一生幸せな結婚生活を続けるための講座。性生活・コミュニケーション・パートナーシップの考え方・健康法を学び、ふたりの絆をより深めましょう。">
+  <style>
+    /* ===== Reset & Base ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+      color: #333;
+      background: #fff;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ===== Typography ===== */
+    .section-title {
+      font-size: clamp(1.4rem, 4vw, 2rem);
+      font-weight: 800;
+      line-height: 1.4;
+      text-align: center;
+      margin-bottom: 0.5rem;
+    }
+    .section-subtitle {
+      text-align: center;
+      color: #888;
+      font-size: 0.9rem;
+      letter-spacing: 0.08em;
+      margin-bottom: 2.5rem;
+      text-transform: uppercase;
+    }
+
+    /* ===== Layout ===== */
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    section { padding: 60px 0; }
+
+    /* ===== Colors ===== */
+    :root {
+      --primary: #c8956c;
+      --primary-dark: #a5714b;
+      --primary-light: #f5e8de;
+      --accent: #e8c5a8;
+      --dark: #2a1f1a;
+      --text-muted: #777;
+      --bg-warm: #fdf8f4;
+      --border: #e8ddd5;
+    }
+
+    /* ===== CTA Button ===== */
+    .btn-cta {
+      display: block;
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 22px 20px;
+      background: linear-gradient(135deg, #e8955a, #c8956c);
+      color: #fff;
+      font-size: 1.2rem;
+      font-weight: 800;
+      text-align: center;
+      border-radius: 60px;
+      box-shadow: 0 6px 24px rgba(200,149,108,0.45);
+      letter-spacing: 0.04em;
+      transition: transform 0.2s, box-shadow 0.2s;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-cta:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(200,149,108,0.55); }
+    .btn-cta small { display: block; font-size: 0.75rem; font-weight: 400; margin-top: 4px; opacity: 0.9; }
+    .btn-wrap { text-align: center; margin-top: 2rem; }
+    .btn-note { text-align: center; font-size: 0.8rem; color: var(--text-muted); margin-top: 10px; }
+
+    /* ===== Header / Hero ===== */
+    #hero {
+      background: linear-gradient(160deg, #2a1f1a 0%, #4a3228 60%, #6b4b3a 100%);
+      color: #fff;
+      padding: 70px 0 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    #hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    #hero .container { position: relative; z-index: 1; }
+    .hero-label {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      padding: 6px 18px;
+      border-radius: 30px;
+      margin-bottom: 1.5rem;
+    }
+    .hero-title {
+      font-size: clamp(1.8rem, 6vw, 3rem);
+      font-weight: 900;
+      line-height: 1.3;
+      margin-bottom: 1rem;
+    }
+    .hero-title em {
+      color: var(--accent);
+      font-style: normal;
+    }
+    .hero-copy {
+      font-size: clamp(1rem, 3vw, 1.2rem);
+      opacity: 0.88;
+      margin-bottom: 2rem;
+      line-height: 1.9;
+    }
+    .hero-price-box {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 2rem;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .hero-price-item { flex: 1; min-width: 200px; }
+    .hero-price-item .label { font-size: 0.8rem; opacity: 0.7; margin-bottom: 4px; }
+    .hero-price-item .price { font-size: 1.8rem; font-weight: 900; color: var(--accent); }
+    .hero-price-item .price span { font-size: 1rem; font-weight: 400; }
+    .hero-price-item .desc { font-size: 0.75rem; opacity: 0.7; margin-top: 4px; }
+
+    /* ===== Pain ===== */
+    #pain {
+      background: var(--bg-warm);
+    }
+    .pain-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .pain-list li {
+      background: #fff;
+      border-left: 4px solid var(--primary);
+      border-radius: 8px;
+      padding: 16px 20px;
+      font-size: 0.98rem;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .pain-list li::before {
+      content: "✓";
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    /* ===== Promise ===== */
+    #promise {
+      background: var(--dark);
+      color: #fff;
+      text-align: center;
+    }
+    #promise .section-title { color: #fff; }
+    #promise .section-subtitle { color: rgba(255,255,255,0.5); }
+    .promise-text {
+      font-size: clamp(1rem, 3vw, 1.2rem);
+      line-height: 2;
+      opacity: 0.88;
+      margin-bottom: 2.5rem;
+    }
+    .promise-text strong { color: var(--accent); }
+
+    /* ===== Profile ===== */
+    #profile {
+      background: #fff;
+    }
+    .profile-card {
+      display: flex;
+      gap: 30px;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+    .profile-img-wrap {
+      flex-shrink: 0;
+      width: 140px;
+    }
+    .profile-img-placeholder {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary-light), var(--accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      color: var(--primary);
+    }
+    .profile-info { flex: 1; min-width: 250px; }
+    .profile-name {
+      font-size: 1.4rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .profile-name-en {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      letter-spacing: 0.08em;
+    }
+    .profile-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .profile-tag {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 14px;
+      border-radius: 20px;
+    }
+    .profile-bio { font-size: 0.95rem; line-height: 1.9; color: #555; }
+
+    /* ===== Curriculum ===== */
+    #curriculum {
+      background: var(--bg-warm);
+    }
+    .curriculum-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .curriculum-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 3px 16px rgba(0,0,0,0.07);
+      border-top: 4px solid var(--primary);
+    }
+    .curriculum-card .icon {
+      font-size: 2.2rem;
+      margin-bottom: 12px;
+    }
+    .curriculum-card h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: var(--dark);
+    }
+    .curriculum-card p {
+      font-size: 0.88rem;
+      color: #666;
+      line-height: 1.8;
+    }
+    .curriculum-card ul {
+      list-style: none;
+      margin-top: 10px;
+    }
+    .curriculum-card ul li {
+      font-size: 0.85rem;
+      color: #555;
+      padding: 4px 0;
+      border-bottom: 1px dashed var(--border);
+      display: flex;
+      gap: 8px;
+    }
+    .curriculum-card ul li::before { content: "◆"; color: var(--primary); font-size: 0.6rem; margin-top: 6px; flex-shrink: 0; }
+
+    /* ===== For Who ===== */
+    #forwho { background: #fff; }
+    .forwho-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .forwho-list li {
+      background: var(--primary-light);
+      border-radius: 12px;
+      padding: 18px 22px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    .forwho-list li .num {
+      background: var(--primary);
+      color: #fff;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* ===== Testimonials ===== */
+    #testimonials {
+      background: var(--bg-warm);
+    }
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    .testimonial-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+      position: relative;
+    }
+    .testimonial-card::before {
+      content: '"';
+      position: absolute;
+      top: 14px;
+      left: 22px;
+      font-size: 4rem;
+      color: var(--accent);
+      line-height: 1;
+      font-family: Georgia, serif;
+    }
+    .testimonial-text {
+      font-size: 0.93rem;
+      line-height: 1.9;
+      color: #444;
+      padding-top: 28px;
+      margin-bottom: 16px;
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .testimonial-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary-light), var(--accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+    }
+    .testimonial-name { font-size: 0.88rem; font-weight: 700; }
+    .testimonial-meta { font-size: 0.78rem; color: var(--text-muted); }
+
+    /* ===== Pricing ===== */
+    #pricing {
+      background: var(--dark);
+      color: #fff;
+    }
+    #pricing .section-title { color: #fff; }
+    #pricing .section-subtitle { color: rgba(255,255,255,0.5); }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-bottom: 2rem;
+    }
+    .pricing-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 20px;
+      padding: 36px 28px;
+      text-align: center;
+      position: relative;
+      transition: transform 0.2s;
+    }
+    .pricing-card:hover { transform: translateY(-4px); }
+    .pricing-card.featured {
+      background: linear-gradient(135deg, rgba(200,149,108,0.25), rgba(232,197,168,0.15));
+      border-color: var(--primary);
+    }
+    .pricing-badge {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 5px 20px;
+      border-radius: 20px;
+      white-space: nowrap;
+    }
+    .pricing-name { font-size: 0.95rem; opacity: 0.7; margin-bottom: 6px; letter-spacing: 0.05em; }
+    .pricing-price {
+      font-size: 2.8rem;
+      font-weight: 900;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .pricing-price span { font-size: 1.2rem; }
+    .pricing-note { font-size: 0.8rem; opacity: 0.65; margin-bottom: 24px; }
+    .pricing-features {
+      list-style: none;
+      text-align: left;
+      margin-bottom: 28px;
+    }
+    .pricing-features li {
+      font-size: 0.88rem;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      display: flex;
+      gap: 10px;
+    }
+    .pricing-features li::before { content: "✓"; color: var(--primary); font-weight: 800; flex-shrink: 0; }
+
+    /* ===== FAQ ===== */
+    #faq { background: var(--bg-warm); }
+    .faq-list { display: flex; flex-direction: column; gap: 12px; }
+    .faq-item {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .faq-q {
+      padding: 20px 24px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      cursor: pointer;
+    }
+    .faq-q-icon {
+      background: var(--primary);
+      color: #fff;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .faq-a {
+      padding: 0 24px 20px 64px;
+      font-size: 0.9rem;
+      color: #555;
+      line-height: 1.9;
+    }
+
+    /* ===== Final CTA ===== */
+    #final-cta {
+      background: linear-gradient(160deg, #2a1f1a, #4a3228);
+      color: #fff;
+      text-align: center;
+      padding: 80px 0;
+    }
+    #final-cta .section-title { color: #fff; }
+    .final-cta-copy {
+      font-size: 1rem;
+      opacity: 0.85;
+      line-height: 2;
+      margin-bottom: 2.5rem;
+    }
+    .final-cta-copy strong { color: var(--accent); }
+
+    /* ===== Footer ===== */
+    footer {
+      background: #1a1210;
+      color: rgba(255,255,255,0.5);
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 0.78rem;
+    }
+    footer a { color: rgba(255,255,255,0.6); margin: 0 8px; }
+
+    /* ===== Divider ===== */
+    .divider {
+      width: 60px;
+      height: 3px;
+      background: var(--primary);
+      margin: 0 auto 2rem;
+      border-radius: 2px;
+    }
+
+    /* ===== Notice Ribbon ===== */
+    .notice-ribbon {
+      background: var(--primary);
+      color: #fff;
+      text-align: center;
+      padding: 12px 20px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 600px) {
+      section { padding: 48px 0; }
+      .hero-price-box { flex-direction: column; gap: 16px; }
+      .profile-card { flex-direction: column; align-items: center; text-align: center; }
+      .profile-tags { justify-content: center; }
+      .faq-a { padding-left: 44px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Notice -->
+  <div class="notice-ribbon">
+    🌸 只今、先行受付中 ── 定員になり次第受付終了となります
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="container">
+      <span class="hero-label">Partnership School / 講座</span>
+      <h1 class="hero-title">
+        <em>一生幸せな<br>結婚生活</em>を続けるための<br>すべてが、ここにある。
+      </h1>
+      <p class="hero-copy">
+        性生活・コミュニケーション・パートナーシップの考え方・健康法──<br>
+        夫婦の絆を深め、<strong>愛し続ける</strong>ための実践プログラム
+      </p>
+
+      <div class="hero-price-box">
+        <div class="hero-price-item">
+          <div class="label">動画講座のみ</div>
+          <div class="price">¥100,000<span>（税込）</span></div>
+          <div class="desc">ご自身のペースで学べる</div>
+        </div>
+        <div class="hero-price-item">
+          <div class="label">伴走・カウンセリング付きプラン</div>
+          <div class="price">¥200,000<span>（税込）</span></div>
+          <div class="desc">週1回 × 3ヶ月 ＋ 個別サポート</div>
+        </div>
+      </div>
+
+      <a href="#pricing" class="btn-cta">
+        今すぐ詳細を見る・お申込みへ
+        <small>↓ 残席わずか ── 先着順</small>
+      </a>
+      <p class="btn-note" style="color:rgba(255,255,255,0.55); margin-top:12px;">
+        ※ お申込み後に詳細をご案内いたします
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== PAIN ===== -->
+  <section id="pain">
+    <div class="container">
+      <p class="section-subtitle">PAIN POINTS</p>
+      <h2 class="section-title">こんなお悩み、ありませんか？</h2>
+      <div class="divider"></div>
+      <ul class="pain-list">
+        <li>最近、パートナーとの会話が減ってきた気がする…</li>
+        <li>夫婦の時間はあるのに、なんとなくすれ違っている</li>
+        <li>性生活についてパートナーと率直に話せていない</li>
+        <li>結婚当初の「大切にしたい」という気持ちが薄れている</li>
+        <li>将来もずっとふたりで仲よくいられるか不安…</li>
+        <li>自分の健康や身体のことを後回しにしてしまっている</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== PROMISE ===== -->
+  <section id="promise">
+    <div class="container">
+      <p class="section-subtitle">OUR PROMISE</p>
+      <h2 class="section-title">この講座は、<br>あなたとパートナーの<br>「これから」を変えます</h2>
+      <div class="divider" style="background:var(--accent);"></div>
+      <p class="promise-text">
+        夫婦関係の悩みの多くは、<strong>「知識」と「対話」</strong>の不足から生まれます。<br><br>
+        この講座では、セクシャルウェルネス・コミュニケーション・健康法など<br>
+        パートナーシップを豊かにする<strong>実践的な知識と習慣</strong>を体系的に学べます。<br><br>
+        「もっと早く知りたかった」と言われる内容を、<br>
+        夏目江理が丁寧に、あなたのペースに合わせてお届けします。
+      </p>
+      <a href="#pricing" class="btn-cta" style="background:linear-gradient(135deg,var(--primary),var(--accent)); color:#2a1f1a;">
+        申込みページへ進む
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== PROFILE ===== -->
+  <section id="profile">
+    <div class="container">
+      <p class="section-subtitle">INSTRUCTOR</p>
+      <h2 class="section-title">講師紹介</h2>
+      <div class="divider"></div>
+      <div class="profile-card">
+        <div class="profile-img-wrap">
+          <div class="profile-img-placeholder">🌸</div>
+        </div>
+        <div class="profile-info">
+          <div class="profile-name">夏目 江理</div>
+          <div class="profile-name-en">Eri Natsume</div>
+          <div class="profile-tags">
+            <span class="profile-tag">パートナーシップコーチ</span>
+            <span class="profile-tag">セクシャルウェルネス</span>
+            <span class="profile-tag">婚姻カウンセラー</span>
+          </div>
+          <p class="profile-bio">
+            自身の結婚生活の経験と、数多くのカップル・夫婦へのカウンセリングを通じて、
+            「一生幸せに共に歩む夫婦」の共通点を体系化。<br><br>
+            性生活・コミュニケーション・健康法を統合した独自のアプローチで、
+            多くの夫婦の関係改善・深化をサポートしてきた。<br><br>
+            「正しい知識と対話があれば、どんな夫婦でも幸せになれる」を信念に
+            パートナーシップの学校を主宰。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CURRICULUM ===== -->
+  <section id="curriculum">
+    <div class="container">
+      <p class="section-subtitle">CURRICULUM</p>
+      <h2 class="section-title">講座カリキュラム</h2>
+      <div class="divider"></div>
+      <div class="curriculum-grid">
+
+        <div class="curriculum-card">
+          <div class="icon">💑</div>
+          <h3>パートナーシップの考え方</h3>
+          <p>幸せな夫婦が共有している価値観と思考パターン。関係を長続きさせる土台を学びます。</p>
+          <ul>
+            <li>愛着スタイルを知る</li>
+            <li>期待値のすり合わせ</li>
+            <li>感謝と承認の習慣</li>
+            <li>対等な関係の築き方</li>
+          </ul>
+        </div>
+
+        <div class="curriculum-card">
+          <div class="icon">💬</div>
+          <h3>コミュニケーション</h3>
+          <p>すれ違いをなくし、気持ちが伝わる会話術。ケンカを「成長の機会」に変える方法も。</p>
+          <ul>
+            <li>伝わる言葉の選び方</li>
+            <li>聴く力を高めるワーク</li>
+            <li>感情的にならない対話法</li>
+            <li>定期的な夫婦会議のつくり方</li>
+          </ul>
+        </div>
+
+        <div class="curriculum-card">
+          <div class="icon">🌹</div>
+          <h3>性生活・セクシャルウェルネス</h3>
+          <p>パートナーと率直に話すための土台づくりと、ふたりの絆を深めるための正しい知識。</p>
+          <ul>
+            <li>セクシャルウェルネスの基礎知識</li>
+            <li>オープンな対話の始め方</li>
+            <li>身体の変化と向き合い方</li>
+            <li>親密さを高める習慣</li>
+          </ul>
+        </div>
+
+        <div class="curriculum-card">
+          <div class="icon">🌿</div>
+          <h3>健康法</h3>
+          <p>夫婦で長く健康に過ごすための食事・運動・メンタルケアの実践的メソッド。</p>
+          <ul>
+            <li>ホルモンバランスと関係性</li>
+            <li>睡眠と感情の関係</li>
+            <li>ふたりでできる健康習慣</li>
+            <li>更年期・ライフステージへの備え</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOR WHO ===== -->
+  <section id="forwho">
+    <div class="container">
+      <p class="section-subtitle">FOR WHOM</p>
+      <h2 class="section-title">こんな方に届けたい</h2>
+      <div class="divider"></div>
+      <ul class="forwho-list">
+        <li><span class="num">1</span>パートナーとの関係をもっと深めたい方</li>
+        <li><span class="num">2</span>夫婦のコミュニケーションに悩みを感じている方</li>
+        <li><span class="num">3</span>性生活について正しく学び、パートナーと話せるようになりたい方</li>
+        <li><span class="num">4</span>健康的にいつまでも夫婦で仲よくいたい方</li>
+        <li><span class="num">5</span>婚活・プレ婚の方（結婚前に学んでおきたい）</li>
+        <li><span class="num">6</span>一人で悩むよりも、体系的に学んで実践したい方</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials">
+    <div class="container">
+      <p class="section-subtitle">VOICE</p>
+      <h2 class="section-title">受講者の声</h2>
+      <div class="divider"></div>
+      <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+          <p class="testimonial-text">
+            パートナーシップや性生活について、こんなにオープンに学べる場所があるとは思いませんでした。
+            夫との会話が増えて、関係が明らかに変わりました。受講して本当によかったです。
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">😊</div>
+            <div>
+              <div class="testimonial-name">A.K. さん（38歳・主婦）</div>
+              <div class="testimonial-meta">結婚10年目 / 動画講座受講</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <p class="testimonial-text">
+            カウンセリング付きプランを選んで正解でした。自分では気づかなかった関係パターンを
+            江理先生に指摘してもらい、夫婦関係が劇的に変わりました。3ヶ月があっという間でした。
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">🌸</div>
+            <div>
+              <div class="testimonial-name">M.T. さん（42歳・会社員）</div>
+              <div class="testimonial-meta">結婚15年目 / 伴走プラン受講</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <p class="testimonial-text">
+            結婚前に受講しました。性生活やコミュニケーションについて、パートナーと一緒に学べたことで
+            スタートからとても良い関係が築けています。すべての夫婦・カップルに勧めたいです。
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">💌</div>
+            <div>
+              <div class="testimonial-name">Y.S. さん（29歳）</div>
+              <div class="testimonial-meta">婚約中 / 動画講座受講</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section id="pricing">
+    <div class="container">
+      <p class="section-subtitle">PRICING</p>
+      <h2 class="section-title">料金プラン</h2>
+      <div class="divider" style="background:var(--accent);"></div>
+      <div class="pricing-grid">
+
+        <!-- Plan A -->
+        <div class="pricing-card">
+          <div class="pricing-name">動画講座プラン</div>
+          <div class="pricing-price">¥100,000<span> 税込</span></div>
+          <div class="pricing-note">一括払い ／ 分割相談可</div>
+          <ul class="pricing-features">
+            <li>全カリキュラム動画（4テーマ）</li>
+            <li>テキスト・ワークシート付き</li>
+            <li>受講期間：無制限視聴</li>
+            <li>コミュニティへの参加</li>
+          </ul>
+          <a href="#form" class="btn-cta" style="font-size:1rem; padding:16px 20px;">
+            このプランで申込む
+          </a>
+        </div>
+
+        <!-- Plan B (featured) -->
+        <div class="pricing-card featured">
+          <div class="pricing-badge">🌸 おすすめ ── 最大の成果</div>
+          <div class="pricing-name">伴走・カウンセリング付きプラン</div>
+          <div class="pricing-price">¥200,000<span> 税込</span></div>
+          <div class="pricing-note">3ヶ月 ／ 分割相談可</div>
+          <ul class="pricing-features">
+            <li>動画プランのすべてを含む</li>
+            <li>週1回 × 計12回のオンライン授業</li>
+            <li>個別カウンセリング（月1回）</li>
+            <li>チャットサポート（平日）</li>
+            <li>3ヶ月間の伴走サポート</li>
+          </ul>
+          <a href="#form" class="btn-cta">
+            このプランで申込む
+            <small>↓ 定員になり次第締切</small>
+          </a>
+        </div>
+
+      </div>
+
+      <p style="text-align:center; font-size:0.82rem; color:rgba(255,255,255,0.55); margin-top:1.5rem;">
+        ※ 分割払いについてはお申込み後にご相談ください<br>
+        ※ 一度ご購入いただいた講座の返金はできません。ご不明な点はお気軽にお問い合わせください。
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq">
+    <div class="container">
+      <p class="section-subtitle">FAQ</p>
+      <h2 class="section-title">よくある質問</h2>
+      <div class="divider"></div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <div class="faq-q"><span class="faq-q-icon">Q</span>夫婦で一緒に受講できますか？</div>
+          <div class="faq-a">はい、ご夫婦で一緒に受講いただくことをおすすめしています。ふたりで学ぶことで、より深い対話が生まれやすくなります。伴走プランでは、ご夫婦でのカウンセリングも可能です（別途ご相談ください）。</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q"><span class="faq-q-icon">Q</span>動画はいつでも視聴できますか？</div>
+          <div class="faq-a">はい。動画講座プランはご購入後すぐにアクセスでき、視聴期限はありません。ご自身のペースで繰り返し学習していただけます。</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q"><span class="faq-q-icon">Q</span>性生活に関する内容は、どのくらい踏み込んでいますか？</div>
+          <div class="faq-a">医学的・科学的根拠に基づいた、品のある内容でお届けします。過激な表現はなく、パートナーとオープンに話せるようになるための「知識・言葉・対話の方法」を中心にお伝えします。</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q"><span class="faq-q-icon">Q</span>伴走プランのオンライン授業はいつですか？</div>
+          <div class="faq-a">週1回、受講者様のご都合に合わせてスケジュールを調整します。平日夜・週末も対応可能です。Zoomを使ったオンライン形式で行います。</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q"><span class="faq-q-icon">Q</span>結婚前でも受講できますか？</div>
+          <div class="faq-a">もちろんです。婚約中・婚活中の方にも大変好評です。結婚前に正しい知識と対話の習慣を身につけることで、より良いスタートを切ることができます。</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q"><span class="faq-q-icon">Q</span>分割払いはできますか？</div>
+          <div class="faq-a">はい、ご相談に応じます。お申込み完了後に個別にご連絡ください。クレジットカードの分割払いにも対応しています。</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section id="final-cta">
+    <div class="container">
+      <p class="section-subtitle" style="color:rgba(255,255,255,0.45);">JOIN US</p>
+      <h2 class="section-title" style="color:#fff;">
+        ふたりの「これから」に<br>投資するときが来ました
+      </h2>
+      <div class="divider" style="background:var(--accent);"></div>
+      <p class="final-cta-copy">
+        関係が壊れてから修復するのは、何倍もエネルギーが必要です。<br>
+        <strong>いま、幸せなうちに学ぶことが最大の近道。</strong><br><br>
+        夏目江理が、あなたとパートナーの「一生幸せな結婚生活」を<br>
+        全力でサポートします。
+      </p>
+      <a href="#form" class="btn-cta">
+        パートナーシップの学校に参加する
+        <small>↓ お申込みはこちらから（残席わずか）</small>
+      </a>
+      <p class="btn-note" style="color:rgba(255,255,255,0.5); margin-top:12px;">
+        ご不明な点はお気軽にお問い合わせください
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== FORM ANCHOR ===== -->
+  <section id="form" style="background:var(--bg-warm); padding:60px 0;">
+    <div class="container" style="text-align:center;">
+      <p class="section-subtitle">APPLY</p>
+      <h2 class="section-title">お申込みフォーム</h2>
+      <div class="divider"></div>
+      <div style="background:#fff; border-radius:20px; padding:40px 32px; box-shadow:0 4px 20px rgba(0,0,0,0.08); max-width:520px; margin:0 auto;">
+        <p style="font-size:0.92rem; color:#555; line-height:1.9; margin-bottom:24px;">
+          下記のボタンよりお申込みページへお進みください。<br>
+          ご不明な点はお申込み前にお気軽にご連絡ください。
+        </p>
+        <!-- UTAGEフォームをここに埋め込み -->
+        <a href="#" class="btn-cta" style="font-size:1.1rem;">
+          申込みページへ進む
+          <small>※ UTAGE決済ページに移動します</small>
+        </a>
+        <p style="font-size:0.78rem; color:#aaa; margin-top:16px;">
+          SSL暗号化通信により安全にお手続きいただけます
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 夏目江理 / パートナーシップの学校　All rights reserved.</p>
+    <p style="margin-top:8px;">
+      <a href="#">特定商取引法に基づく表記</a>
+      <a href="#">プライバシーポリシー</a>
+      <a href="#">お問い合わせ</a>
+    </p>
+  </footer>
+
+</body>
+</html>

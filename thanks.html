@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お申込みありがとうございます | パートナーシップの学校</title>
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+      color: #333;
+      background: #fdf8f4;
+      min-height: 100vh;
+    }
+
+    :root {
+      --primary: #c8956c;
+      --primary-dark: #a5714b;
+      --primary-light: #f5e8de;
+      --accent: #e8c5a8;
+      --dark: #2a1f1a;
+      --text-muted: #777;
+      --bg-warm: #fdf8f4;
+      --border: #e8ddd5;
+    }
+
+    /* ===== Hero Thanks ===== */
+    .thanks-hero {
+      background: linear-gradient(160deg, #2a1f1a 0%, #4a3228 60%, #6b4b3a 100%);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px 60px;
+    }
+    .thanks-icon {
+      font-size: 4rem;
+      margin-bottom: 16px;
+      animation: pop 0.5s cubic-bezier(.36,1.6,.6,1) both;
+    }
+    @keyframes pop {
+      from { transform: scale(0.5); opacity: 0; }
+      to   { transform: scale(1);   opacity: 1; }
+    }
+    .thanks-label {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      padding: 6px 20px;
+      border-radius: 30px;
+      margin-bottom: 20px;
+    }
+    .thanks-title {
+      font-size: clamp(1.6rem, 5vw, 2.4rem);
+      font-weight: 900;
+      line-height: 1.4;
+      margin-bottom: 16px;
+      color: var(--accent);
+    }
+    .thanks-subtitle {
+      font-size: clamp(1rem, 3vw, 1.15rem);
+      opacity: 0.85;
+      line-height: 1.9;
+    }
+
+    /* ===== Card Section ===== */
+    .card-section {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 36px 32px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+      margin-top: 32px;
+    }
+
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: var(--dark);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card-title-icon {
+      background: var(--primary-light);
+      color: var(--primary);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .card p { font-size: 0.93rem; line-height: 1.9; color: #555; margin-bottom: 12px; }
+    .card p:last-child { margin-bottom: 0; }
+    .card strong { color: var(--dark); }
+
+    /* ===== Steps ===== */
+    .steps {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 8px;
+    }
+    .steps li {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .step-num {
+      background: var(--primary);
+      color: #fff;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .step-body { flex: 1; }
+    .step-title { font-weight: 700; font-size: 0.95rem; color: var(--dark); margin-bottom: 2px; }
+    .step-desc { font-size: 0.85rem; color: #666; line-height: 1.7; }
+
+    /* ===== SNS ===== */
+    .sns-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .sns-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--bg-warm);
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-size: 0.88rem;
+      border: 1px solid var(--border);
+    }
+    .sns-item .sns-icon { font-size: 1.5rem; flex-shrink: 0; }
+    .sns-item .sns-label { font-weight: 700; color: var(--dark); }
+    .sns-item .sns-url { font-size: 0.78rem; color: var(--primary); word-break: break-all; }
+
+    /* ===== Message ===== */
+    .message-box {
+      background: linear-gradient(135deg, var(--primary-light), #fff8f4);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 24px 24px;
+      margin-top: 32px;
+      font-size: 0.93rem;
+      line-height: 1.9;
+      color: #444;
+    }
+    .message-box .sign {
+      margin-top: 16px;
+      text-align: right;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--dark);
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background: var(--dark);
+      color: rgba(255,255,255,0.5);
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 0.78rem;
+    }
+    footer a { color: rgba(255,255,255,0.6); margin: 0 8px; }
+
+    @media (max-width: 600px) {
+      .card { padding: 28px 20px; }
+      .thanks-hero { padding: 60px 20px 48px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HERO ===== -->
+  <div class="thanks-hero">
+    <div class="thanks-icon">🌸</div>
+    <span class="thanks-label">THANK YOU / お申込み完了</span>
+    <h1 class="thanks-title">
+      お申込みありがとうございます！
+    </h1>
+    <p class="thanks-subtitle">
+      パートナーシップの学校へようこそ。<br>
+      ご登録いただいたメールアドレスに確認メールをお送りしました。
+    </p>
+  </div>
+
+  <!-- ===== CONTENT ===== -->
+  <div class="card-section">
+
+    <!-- 次のステップ -->
+    <div class="card">
+      <div class="card-title">
+        <span class="card-title-icon">📋</span>
+        今後の流れ
+      </div>
+      <ul class="steps">
+        <li>
+          <span class="step-num">1</span>
+          <div class="step-body">
+            <div class="step-title">確認メールをご確認ください</div>
+            <div class="step-desc">
+              ご登録のメールアドレスに確認メールが届きます。<br>
+              届かない場合は迷惑メールフォルダをご確認ください。
+            </div>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <div class="step-body">
+            <div class="step-title">講座へのアクセス方法をご案内</div>
+            <div class="step-desc">
+              お支払い確認後、講座視聴ページへのアクセス情報をメールにてお送りします。<br>
+              通常1〜2営業日以内にご連絡いたします。
+            </div>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <div class="step-body">
+            <div class="step-title">【伴走プランの方】スケジュール調整</div>
+            <div class="step-desc">
+              伴走・カウンセリング付きプランをお選びの方は、<br>
+              初回授業のスケジュール調整のご連絡をお送りします。
+            </div>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">4</span>
+          <div class="step-body">
+            <div class="step-title">いよいよスタート！</div>
+            <div class="step-desc">
+              ご自身のペースで、楽しみながら学んでいきましょう。<br>
+              わからないことはいつでも気軽にご連絡ください。
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- お願い -->
+    <div class="card">
+      <div class="card-title">
+        <span class="card-title-icon">📧</span>
+        メール受信設定のお願い
+      </div>
+      <p>
+        講座の重要なお知らせは<strong>メール</strong>でお送りします。<br>
+        <strong>@utage-system.com</strong> および <strong>夏目江理</strong> からのメールが届くよう、
+        受信設定・ドメイン許可の設定をお願いいたします。
+      </p>
+      <p>
+        Gmailをお使いの方は「プロモーション」タブや迷惑メールフォルダに振り分けられることがありますので、ご注意ください。
+      </p>
+    </div>
+
+    <!-- SNS フォロー -->
+    <div class="card">
+      <div class="card-title">
+        <span class="card-title-icon">✨</span>
+        夏目江理のSNSをフォローしよう
+      </div>
+      <p style="margin-bottom:16px;">
+        最新情報・限定コンテンツ・日々のヒントを発信中です。<br>
+        ぜひフォローしてつながりましょう！
+      </p>
+      <div class="sns-grid">
+        <div class="sns-item">
+          <span class="sns-icon">📸</span>
+          <div>
+            <div class="sns-label">Instagram</div>
+            <div class="sns-url">@eri_natsume_（仮）</div>
+          </div>
+        </div>
+        <div class="sns-item">
+          <span class="sns-icon">📹</span>
+          <div>
+            <div class="sns-label">YouTube</div>
+            <div class="sns-url">夏目江理チャンネル（仮）</div>
+          </div>
+        </div>
+        <div class="sns-item">
+          <span class="sns-icon">💬</span>
+          <div>
+            <div class="sns-label">LINE公式アカウント</div>
+            <div class="sns-url">友だち追加はこちら（仮）</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- メッセージ -->
+    <div class="message-box">
+      <p>
+        この度はパートナーシップの学校へのお申込み、<br>
+        本当にありがとうございます。
+      </p>
+      <p>
+        ふたりの関係をより豊かにしたい──そんな勇気ある一歩を踏み出してくださったこと、
+        心から嬉しく思います。
+      </p>
+      <p>
+        一生幸せな結婚生活を続けるために、<br>
+        私・夏目江理が全力でサポートしてまいります。<br>
+        一緒に、素敵な「ふたりの時間」を育てていきましょう！
+      </p>
+      <div class="sign">夏目 江理 🌸</div>
+    </div>
+
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 夏目江理 / パートナーシップの学校　All rights reserved.</p>
+    <p style="margin-top:8px;">
+      <a href="#">特定商取引法に基づく表記</a>
+      <a href="#">プライバシーポリシー</a>
+      <a href="#">お問い合わせ</a>
+    </p>
+  </footer>
+
+</body>
+</html>
